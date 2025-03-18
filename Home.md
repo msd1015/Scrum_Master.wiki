@@ -1,7 +1,7 @@
 Somos un equipo de trabajo del grado Ingeniería de la Salud, de la Universidad de Burgos
 
 * María Alonso Mata : @mam105
-* Emma Arrieta Iglesias : @eai1006
+* Emma Arrieta Iglesias : @Emma281
 * María Sabadell de Olano : @msd1015
 
 Para poder entender y explicar la metodología Scrum realizaremos una manera colaborativa de una Wiki.
