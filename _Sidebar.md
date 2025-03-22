@@ -1,1 +1,0 @@
-no sé que es esto
