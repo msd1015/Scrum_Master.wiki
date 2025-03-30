@@ -2,7 +2,7 @@ Somos un equipo de trabajo del grado Ingeniería de la Salud, de la Universidad 
 
 Nombre de los estudiantes y sus respectivos usuarios:
 * María Alonso Mata : @mam105
-* Emma Arrieta Iglesias : @Emma281
+* Emma Arrieta Iglesia : @Emma281
 * María Sabadell de Olano : @msd1015
 
 Para poder entender y explicar la metodología Scrum realizaremos una manera colaborativa de una Wiki.
