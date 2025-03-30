@@ -7,7 +7,7 @@ Nombre de los estudiantes y sus respectivos usuarios:
 
 Para poder entender y explicar la metodología Scrum realizaremos una manera colaborativa de una Wiki.
 
-Los principales sitios web de los cuales se basará nuestro proyecto son:
+Los principales sitios web en los cuales se basará nuestro proyecto son:
 1. [Libro Scrum Master](https://www.scrummanager.com/files/scrum_master.pdf)
 2. [Ciclo de Vida de Scrum: Todo lo que Necesitas Saber - Lean Management Blog](https://lean-management.site/ciclo-de-vida-de-scrum-todo-lo-que-necesitas-saber/)
 3. [Las 5 habilidades clave de un Product Owner](https://www.scrummanager.com/blog/2024/02/las-5-habilidades-clave-de-un-product-owner/)
